@@ -205,7 +205,7 @@ function Services() {
             className="relative rounded-3xl border border-white/[0.06] bg-ink-muted/40 p-8 md:p-10 backdrop-blur-sm flex flex-col"
           >
             <span className="text-[10px] uppercase tracking-widest text-gold font-bold mb-3">Plan de Crecimiento</span>
-            <h3 className="font-serif text-3xl md:text-4xl text-ivory mb-1">$5,999 MXN<span className="text-lg text-stone font-sans font-normal">/mes</span></h3>
+            <h3 className="font-serif text-3xl md:text-4xl text-ivory mb-1">$2,500 MXN<span className="text-lg text-stone font-sans font-normal">/mes</span></h3>
             <p className="text-sm text-muted mb-6">Inversión publicitaria incluida</p>
             <ul className="space-y-3 mb-8 text-sm text-stone flex-1">
               <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />$1,000 MXN de inversión publicitaria en campañas de Facebook e Instagram, ya incluidos en el precio mensual que pagas</li>
@@ -229,13 +229,11 @@ function Services() {
           >
             <div className="absolute -top-3 left-8 bg-gold text-ink text-[10px] font-extrabold uppercase tracking-widest px-3 py-1 rounded-full">Recomendado</div>
             <span className="text-[10px] uppercase tracking-widest text-gold font-bold mb-3">Plan Elite</span>
-            <h3 className="font-serif text-3xl md:text-4xl text-ivory mb-1">$16,500 MXN<span className="text-lg text-stone font-sans font-normal">/mes</span></h3>
+            <h3 className="font-serif text-3xl md:text-4xl text-ivory mb-1">$5,000 MXN<span className="text-lg text-stone font-sans font-normal">/mes</span></h3>
             <p className="text-sm text-muted mb-6">Inversión publicitaria incluida</p>
             <ul className="space-y-3 mb-8 text-sm text-stone flex-1">
-              <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />$3,000 MXN de inversión publicitaria en campañas de Facebook e Instagram, ya incluidos en el precio mensual que pagas</li>
+              <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />$2,000 MXN de inversión publicitaria en campañas de Facebook e Instagram, ya incluidos en el precio mensual que pagas</li>
               <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />Incluye todo lo del Plan de Crecimiento: Meta Ads y QR para reseñas de Google</li>
-              <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />Página web especial hecha a tu gusto</li>
-              <li className="flex gap-3"><Check className="h-4 w-4 text-gold shrink-0" strokeWidth={2.5} />Dominio personalizado: el nombre del enlace de tu página con el nombre de tu empresa, incluido por 1 año</li>
             </ul>
             <a href="#contacto" className="w-full text-center bg-gold text-ink rounded-xl py-3.5 text-sm font-bold hover:bg-ivory transition-all shadow-[0_0_30px_rgba(201,168,76,0.25)]">Empezar Plan Elite</a>
           </motion.div>
