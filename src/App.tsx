@@ -472,24 +472,26 @@ function Contact() {
           <form
             action="https://formsubmit.co/bajaadsofficial@gmail.com"
             method="POST"
+            acceptCharset="UTF-8"
             className="rounded-3xl border border-white/[0.06] bg-ink-muted/30 p-8 md:p-10 backdrop-blur-sm space-y-6"
           >
             <h3 className="font-serif text-2xl md:text-3xl text-ivory">Formulario de inicio</h3>
             <p className="text-stone text-sm">El precio mensual incluye inversión publicitaria + honorarios de gestión. Comprometidos con tu crecimiento.</p>
             <input type="hidden" name="_subject" value="Nueva solicitud de Baja Ads - bajaadsofficial@gmail.com" />
+            <input type="hidden" name="_template" value="table" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_next" value="https://bajaads.mxarena.site/" />
 
             <div className="border-t border-white/[0.08] pt-5 space-y-4">
               <div className="grid sm:grid-cols-2 gap-4">
-                <input name="Nombre" type="text" placeholder="Nombre" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
-                <input name="Negocio" type="text" placeholder="Negocio" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
+                <input name="nombre" type="text" placeholder="Nombre" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
+                <input name="negocio" type="text" placeholder="Negocio" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
               </div>
               <div className="grid sm:grid-cols-2 gap-4">
-                <input name="Email" type="email" placeholder="Email" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
-                <input name="Número telefónico" type="tel" placeholder="Número telefónico" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
+                <input name="email" type="email" placeholder="Email" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
+                <input name="telefono" type="tel" placeholder="Número telefónico" required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all placeholder:text-muted/50" />
               </div>
-              <textarea name="Cuéntanos brevemente" placeholder="Cuéntanos brevemente sobre tu negocio y lo que necesitas..." rows={5} required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all resize-none placeholder:text-muted/50" />
+              <textarea name="mensaje" placeholder="Cuéntanos brevemente sobre tu negocio y lo que necesitas..." rows={5} required className="w-full rounded-xl bg-ink text-ivory border border-white/[0.08] px-4 py-3 text-sm focus:outline-none focus:border-gold/40 focus:ring-1 focus:ring-gold/20 transition-all resize-none placeholder:text-muted/50" />
             </div>
 
             <button
